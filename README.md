@@ -184,7 +184,7 @@ resource "aws_iam_group_policy_attachment" "developers_new_policy" {
 }
 ```
 
-## 📊 Managing Access Keys
+## Managing Access Keys
 
 Access keys should be used sparingly and only for programmatic access. To create access keys:
 
@@ -205,7 +205,7 @@ terraform destroy
 
 **Warning**: This will delete all IAM users, groups, and policies created by this project.
 
-## 📚 AWS IAM Best Practices Reference
+## AWS IAM Best Practices Reference
 
 This project follows AWS IAM best practices:
 
